@@ -5,7 +5,7 @@
 
 ### I'm Rinrroy
 
-- 🌱 I'm a middle school student in China
+- 🌱 I'm a university student in China
 - 📫 This is my email : [1514299108@qq.com](mailto:1514299108@qq.com)
 - ⭐ Look my [coolapk](http://www.coolapk.com/u/9960587)
 
