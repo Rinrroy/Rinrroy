@@ -42,31 +42,25 @@
   </picture>
 </div>
 
-<!--
-================================================================
-🐾 【激活后取消注释】我的 GitAnimals 电子宠物农场
+## 🐾 GitAnimals 电子宠物乐园
 
-使用方法：删掉本段说明最上面的单行注释起始标记、以及本块最末尾的注释结束标记。
-前提：先去 https://www.gitanimals.org/ 用 GitHub 账号登录领第一只宠物，
-确认浏览器能打开 https://render.gitanimals.org/users/Rinrroy 后再取消注释。
-
-农场模式（默认显示下面这段）：
 <div align="center">
+  <p><i>✨ 出场巡逻小队：学生猫本猫 · 圣诞限定姜饼人 · 墨镜企鹅 · 泡澡卡皮巴拉 ✨</i></p>
+  <p>
+    <a href="https://www.gitanimals.org/"><img src="https://render.gitanimals.org/lines/Rinrroy?pet-id=924317257562158940&contribution-view=false" width="24%" height="110" alt="CAT" /></a>
+    <a href="https://www.gitanimals.org/"><img src="https://render.gitanimals.org/lines/Rinrroy?pet-id=924317432913417394&contribution-view=false" width="24%" height="110" alt="GINGERBREAD_SMILE" /></a>
+    <a href="https://www.gitanimals.org/"><img src="https://render.gitanimals.org/lines/Rinrroy?pet-id=924317294472022769&contribution-view=false" width="24%" height="110" alt="PENGUIN_SUNGLASSES" /></a>
+    <a href="https://www.gitanimals.org/"><img src="https://render.gitanimals.org/lines/Rinrroy?pet-id=924317327489586187&contribution-view=false" width="24%" height="110" alt="CAPYBARA_SWIM" /></a>
+  </p>
+  <p><sub>🐾 下面是我的完整农场，点任意位置去 GitAnimals 串门投喂</sub></p>
   <a href="https://www.gitanimals.org/">
-    <img src="https://render.gitanimals.org/farms/Rinrroy" width="600" alt="GitAnimals farm" />
+    <img src="https://render.gitanimals.org/farms/Rinrroy" width="95%" alt="Rinrroy's GitAnimals farm" />
   </a>
   <br>
-  <sub>🐾 点击农场来喂我的宠物 · 每 30 次 commit 就会获得一只新宠物 🥚</sub>
+  <sub>🥚 每 30 次 commits 就会掉落一只新伙伴，来的越多农场越热闹！</sub>
 </div>
 
-三宠并排巡逻模式（把 PET_ID_1 / 2 / 3 换成 JSON 里 personas 数组中的 id 数字，替换上面整个 div 块）：
-<p align="center">
-  <img src="https://render.gitanimals.org/lines/Rinrroy?pet-id=PET_ID_1&contribution-view=false" width="32%" height="110" alt="pet 1" />
-  <img src="https://render.gitanimals.org/lines/Rinrroy?pet-id=PET_ID_2&contribution-view=false" width="32%" height="110" alt="pet 2" />
-  <img src="https://render.gitanimals.org/lines/Rinrroy?pet-id=PET_ID_3&contribution-view=false" width="32%" height="110" alt="pet 3" />
-</p>
-================================================================
--->
+<!-- 想换巡逻小队成员：把上面 pet-id= 后的数字换成你 personas 里其他宠物的 id 即可 -->
 
 ---
 
