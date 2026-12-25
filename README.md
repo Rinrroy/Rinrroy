@@ -29,7 +29,7 @@
 ### 📱 Devices
 
 ![Xiaomi 15 Pro](https://img.shields.io/badge/Xiaomi%2015%20Pro-FF6900?style=flat-square&logo=xiaomi&logoColor=ffffff)
-![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?style=flat-square&logo=windows11&logoColor=ffffff)
+![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTMgNS41TDEwLjUgNC40djcuMUgzVjUuNXptOC40LTEuM0wyMSAzdjguNWgtOS42VjQuMnpNMyAxMi42aDcuNXY3LjFMMyAxOC41di01Ljl6bTguNCAwSDIxVjIxbC05LjYtMS40di03eiIvPjwvc3ZnPg%3D%3D&logoColor=ffffff)
 
 ---
 
