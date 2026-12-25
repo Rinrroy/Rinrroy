@@ -28,7 +28,8 @@
 
 ### 📱 Devices
 
-[![Oneplus 11](https://img.shields.io/badge/OnePlus%2011-dd4814?style=flat-square&logo=oneplus&logoColor=ffffff)](https://www.oneplus.com/11)
+![Xiaomi 15 Pro](https://img.shields.io/badge/Xiaomi%2015%20Pro-FF6900?style=flat-square&logo=xiaomi&logoColor=ffffff)
+![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?style=flat-square&logo=windows11&logoColor=ffffff)
 
 ---
 
@@ -69,11 +70,14 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📈 活跃折线图
 
 <div align="center">
-  <a href="https://github.com/Rinrroy">
-    <img alt="Rinrroy's GitHub stats" src="https://github-readme-stats-one-bice.vercel.app/api?username=Rinrroy&show_icons=true&include_all_commits=true&theme=catppuccin_latte&count_private=true&hide_border=true" height="165" />
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rinrroy&theme=tokyo-night&area=true&hide_border=true&radius=8&height=280&days=31">
+      <img alt="Rinrroy's github activity graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rinrroy&bg_color=ffffff&color=57606a&line=40c463&point=ff9eb5&area_color=9be9a8&area=true&hide_border=true&radius=8&height=280&days=31" width="95%">
+    </picture>
   </a>
 </div>
 
