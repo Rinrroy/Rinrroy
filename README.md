@@ -20,6 +20,32 @@
 
 ---
 
+## 🚀 我的作品 · Pexiov
+
+<div align="center">
+  <a href="https://pexiov.top">
+    <img src="https://pexiov.top/assets/icon.png" width="88" height="88" alt="Pexiov icon" />
+  </a>
+  <h3><a href="https://pexiov.top">Pexiov</a> — 非官方 pixiv 客户端</h3>
+  <p><i>浏览、搜索、收藏、追更与阅读，收进一台轻快的客户端。</i></p>
+  <p>
+    <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+    <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+    <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  </p>
+  <p>
+    <a href="https://pexiov.top">
+      <img src="https://img.shields.io/badge/Pexiov%20官网-pexiov.top-6C5CE7?style=for-the-badge" alt="Pexiov 官网" />
+    </a>
+    <a href="https://github.com/Rinrroy/Pexiov">
+      <img src="https://img.shields.io/badge/GitHub-源码仓库-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Pexiov GitHub Repo" />
+    </a>
+  </p>
+  <sub>📱 Android 官方版 · 社区另有 iOS / HarmonyOS NEXT / Windows 移植版（非官方客户端，与 pixiv 官方无关）</sub>
+</div>
+
+---
+
 ## 🧶 关于这只猫
 
 - 🎓 一枚在中国读书的大学生（I'm a university student in China），平时喜欢敲点有趣的小东西
