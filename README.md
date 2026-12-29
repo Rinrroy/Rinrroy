@@ -24,7 +24,7 @@
 
 <div align="center">
   <a href="https://pexiov.top">
-    <img src="https://pexiov.top/assets/icon.png" width="88" height="88" alt="Pexiov icon" />
+    <img src="./assets/pexiov-icon.png" width="88" height="88" alt="Pexiov icon" />
   </a>
   <h3><a href="https://pexiov.top">Pexiov</a> — 非官方 pixiv 客户端</h3>
   <p><i>浏览、搜索、收藏、追更与阅读，收进一台轻快的客户端。</i></p>
